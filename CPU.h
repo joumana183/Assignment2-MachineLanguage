@@ -25,6 +25,7 @@ public:
     unsigned short getIR();
     void setReg(int i, unsigned char value);
     unsigned char getReg(int i);
+    ALU& getALU();
     void jump(int address);
     void reset();
     void writeScreen(unsigned char value);

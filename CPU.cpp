@@ -86,6 +86,10 @@ unsigned char CPU::getReg(int i){
     return regs.read(i);
 }
 
+ALU& CPU::getALU(){
+    return alu;
+}
+
 void CPU::jump(int address){
     if (address >= 0 && address < 256 && address % 2 == 0)
         pc = address;
