@@ -10,7 +10,7 @@ bool AddFloat::execute(CPU& cpu, Memory& mem) {
     unsigned char valueS = cpu.getReg(s);
     unsigned char valueT = cpu.getReg(t);
     ALU& alu = cpu.getALU();
-    unsigned char result = alu.addFloatingPoint(valueS, valueT);
+    unsigned char result = alu.addFloatPoint(valueS, valueT);
     cpu.setReg(r, result);
     return true;
 }
