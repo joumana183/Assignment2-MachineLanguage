@@ -10,6 +10,7 @@
 #include "Xor.h"
 #include "Rotate.h"
 #include "Jump.h"
+#include "Output.h"
 #include "Halt.h"
 
 Instruction::Instruction(unsigned short word){
@@ -29,6 +30,7 @@ Instruction* Instruction::decode(unsigned short word){
     // decode() is static, so it cannot directly access protected members. Extract r,s here.
     unsigned char r = (word >> 8) & 0xF;
     unsigned char s = (word >> 4) & 0xF;
+    unsigned char xy = word & 0xFF;
     switch (opcode) {
     case 0x1:
         return new LoadMemory(word);
@@ -37,6 +39,9 @@ Instruction* Instruction::decode(unsigned short word){
         return new LoadValue(word);
 
     case 0x3:
+        if (xy == 0xFF) {
+            return new Output(word);
+        }
         return new Store(word);
 
     case 0x4:

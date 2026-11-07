@@ -6,5 +6,5 @@ Halt::Halt(unsigned short word) : Instruction(word) {}
 
 bool Halt::execute(CPU& cpu, Memory& mem){
     cpu.halt();
-    return true;
+    return false;
 }

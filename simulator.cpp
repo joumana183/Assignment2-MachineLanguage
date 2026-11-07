@@ -151,7 +151,7 @@ void Simulator::runMenu()
                 int start;
 
                 cout << "Enter file path: ";
-                cin >> path;
+                getline(cin >> ws, path);
 
                 cout << "Enter starting address in hexadecimal: ";
                 cin >> addressText;
