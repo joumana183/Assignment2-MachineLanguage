@@ -1,4 +1,4 @@
-#include "Simulator.h"
+#include "simulator.h"
 #include <iostream>
 #include <iomanip>
 #include <string>
@@ -299,6 +299,7 @@ while (true) {
     catch (...) {
         cout << "Invalid hexadecimal input!" << endl;
     }
+}
     case 7:
             {
                 cout << "Exiting simulator..." << endl;
@@ -310,8 +311,6 @@ while (true) {
                 cout << "Invalid choice! Please try again." << endl;
             }
         }
-           
 
-    
     } while (choice != 7);
 }

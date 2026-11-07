@@ -1,5 +1,5 @@
 #include <iostream>
-#include "Simulator.h"
+#include "simulator.h"
 
 using namespace std;
 
