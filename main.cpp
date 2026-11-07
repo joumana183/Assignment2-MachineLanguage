@@ -1,6 +1,12 @@
 #include <iostream>
+#include "Simulator.h"
+
 using namespace std;
+
 int main() {
-    cout << "Hello, World!" << endl;
+    Simulator simulator;
+
+    simulator.runMenu();
+
     return 0;
 }
