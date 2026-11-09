@@ -67,6 +67,7 @@ bool CPU::step(){
 void CPU::run(){
     while (step()){
     }
+    displayScreen();
 }
 
 int CPU::getPC()
